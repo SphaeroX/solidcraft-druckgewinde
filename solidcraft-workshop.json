@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "gewindespiel",
+  "name": "Druckgewinde mit Spiel",
+  "kind": "plugin",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "min_app_version": "0.58.0",
+  "summary": "FDM-Gewinde, die passen: in vorhandene Löcher, 90°-Flanken ohne Stützen, Spiel pro Seite, Sackloch bis Boden, Fasen, Kalibrierstück.",
+  "description": "README.md",
+  "category": "generators",
+  "tags": ["gewinde", "threads", "fdm", "3d-druck", "toleranz", "clearance", "kalibrierung"],
+  "permissions": [],
+  "files": [
+    { "asset": "gewindespiel-1.0.0.zip", "role": "package" },
+    { "path": "docs/cover.png", "role": "image" },
+    { "path": "docs/gewinde-im-loch.png", "role": "image" }
+  ]
+}
